@@ -1,12 +1,54 @@
-# React + Vite
+# Weather App 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, modern, and responsive weather application built with React that provides real-time weather data for locations worldwide.
 
-Currently, two official plugins are available:
+## 🛠️ Tech Stack & Tools
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project was built using the following technologies:
 
-## Expanding the ESLint configuration
+* **Frontend:** React,HTML/CSS/JS
+* **Styling:**  Material-UI, Styled Components
+* **API:** OpenWeatherMap API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## ⚙️ Installation & Setup
+
+To run this project locally, follow these steps:
+
+**1. Clone the repository:**
+```bash
+git clone (https://github.com/Vinayakry63/Weather-App)
+cd your-repo-name
+```
+
+**2. Install dependencies:**
+Using npm:
+```bash
+npm install
+```
+**3. Set up environment variables:**
+
+You will need an API key from a weather service provider to run this application.
+
+* Sign up for a free API key at [OpenWeatherMap](https://openweathermap.org/api) (or your chosen API provider).
+* Create a file named `.env` in the root of your project.
+* Add your API key to the `.env` file like this:
+
+    ```
+  VITE_API_KEY=your_api_key_here
+   
+    ```
+    **4. Start the development server:**
+```bash
+npm start
+```
+or
+```bash
+npm run dev
+```
+
+The application should now be running on `http://localhost:3000` (or another port specified in your console).
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
