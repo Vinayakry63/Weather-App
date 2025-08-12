@@ -2,7 +2,7 @@
 
 A clean, modern, and responsive weather application built with React that provides real-time weather data for locations worldwide.
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 This project was built using the following technologies:
 
@@ -11,14 +11,14 @@ This project was built using the following technologies:
 * **API:** OpenWeatherMap API
 
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 To run this project locally, follow these steps:
 
 **1. Clone the repository:**
 ```bash
 git clone (https://github.com/Vinayakry63/Weather-App)
-cd your-repo-name
+cd Weather-App
 ```
 
 **2. Install dependencies:**
@@ -38,7 +38,7 @@ You will need an API key from a weather service provider to run this application
   VITE_API_KEY=your_api_key_here
    
     ```
-    **4. Start the development server:**
+ **4. Start the development server:**
 ```bash
 npm start
 ```
